@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#172b4d"/><stop offset="100%" stop-color="#090d14"/></radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <path d="M44 248 C52 162 84 128 128 128 C172 128 204 162 212 248 Z" fill="#1d4ed8" stroke="#60a5fa" stroke-width="3"/>
+  <path d="M80 126 C78 58 98 34 128 34 C158 34 178 58 176 126 Z" fill="#1e3a8a" stroke="#60a5fa" stroke-width="3"/>
+  <ellipse cx="128" cy="100" rx="30" ry="26" fill="#0f172a"/>
+  <polygon points="108,92 122,98 110,104" fill="#93c5fd"/>
+  <polygon points="148,92 134,98 146,104" fill="#93c5fd"/>
+  <!-- Heavy spiked club -->
+  <path d="M180 218 L216 74 L236 82 L198 224 Z" fill="#78350f" stroke="#d97706" stroke-width="3"/>
+  <circle cx="222" cy="96" r="5" fill="#cbd5e1"/>
+  <circle cx="208" cy="120" r="5" fill="#cbd5e1"/>
+  <circle cx="218" cy="144" r="5" fill="#cbd5e1"/>
+</svg>

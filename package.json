@@ -1,0 +1,30 @@
+{
+  "name": "slay-the-spire-bg-companion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Hybrid card-aware companion app for Slay the Spire: The Board Game (Ironclad & Silent MVP)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test src/engine/__tests__/*.test.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}

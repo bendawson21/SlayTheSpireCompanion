@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#3b2618"/><stop offset="100%" stop-color="#090d14"/></radialGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#64748b"/></linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <path d="M52 246 C58 170 84 134 128 134 C172 134 198 170 204 246 Z" fill="#1e293b" stroke="#475569" stroke-width="3"/>
+  <path d="M74 128 C72 64 94 34 128 34 C162 34 184 64 182 128 Z" fill="#334155" stroke="#64748b" stroke-width="3"/>
+  <ellipse cx="128" cy="106" rx="34" ry="30" fill="#0f172a"/>
+  <rect x="96" y="106" width="64" height="28" rx="10" fill="#475569"/>
+  <circle cx="114" cy="96" r="5" fill="#fbbf24"/>
+  <circle cx="142" cy="96" r="5" fill="#fbbf24"/>
+  <!-- Gold sack -->
+  <ellipse cx="78" cy="196" rx="32" ry="36" fill="#92400e" stroke="#d97706" stroke-width="3"/>
+  <circle cx="68" cy="170" r="8" fill="#facc15"/>
+  <circle cx="84" cy="166" r="8" fill="#eab308"/>
+  <!-- Curved dagger -->
+  <path d="M174 180 L226 106 L204 184 Z" fill="url(#blade)" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="166" y="176" width="28" height="10" rx="3" fill="#b45309" transform="rotate(24 180 181)"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#4c151b"/><stop offset="100%" stop-color="#090d14"/></radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <path d="M44 248 C52 162 84 128 128 128 C172 128 204 162 212 248 Z" fill="#991b1b" stroke="#f87171" stroke-width="3"/>
+  <path d="M80 126 C78 58 98 34 128 34 C158 34 178 58 176 126 Z" fill="#7f1d1d" stroke="#f87171" stroke-width="3"/>
+  <ellipse cx="128" cy="100" rx="30" ry="26" fill="#0f172a"/>
+  <polygon points="108,92 122,98 110,104" fill="#fca5a5"/>
+  <polygon points="148,92 134,98 146,104" fill="#fca5a5"/>
+  <!-- Trident -->
+  <line x1="202" y1="234" x2="202" y2="78" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M180 48 L180 86 L224 86 L224 48 M202 36 L202 86" fill="none" stroke="#f1f5f9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

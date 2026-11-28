@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="65%"><stop offset="0%" stop-color="#451a14"/><stop offset="100%" stop-color="#090d14"/></radialGradient>
+    <radialGradient id="skin" cx="45%" cy="35%" r="60%"><stop offset="0%" stop-color="#f87171"/><stop offset="60%" stop-color="#b91c1c"/><stop offset="100%" stop-color="#7f1d1d"/></radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <!-- Pointy ears -->
+  <polygon points="24,96 92,108 78,144" fill="#b91c1c" stroke="#fca5a5" stroke-width="2"/>
+  <polygon points="232,96 164,108 178,144" fill="#b91c1c" stroke="#fca5a5" stroke-width="2"/>
+  <!-- Head -->
+  <ellipse cx="128" cy="136" rx="58" ry="54" fill="url(#skin)" stroke="#fca5a5" stroke-width="3"/>
+  <!-- Fierce eyes -->
+  <polygon points="94,116 120,128 96,136" fill="#fef08a"/>
+  <polygon points="162,116 136,128 160,136" fill="#fef08a"/>
+  <circle cx="106" cy="127" r="4" fill="#1e293b"/>
+  <circle cx="150" cy="127" r="4" fill="#1e293b"/>
+  <!-- Jagged grin -->
+  <path d="M92 158 Q128 182 164 158 Z" fill="#1c0a0a"/>
+  <polygon points="104,160 112,172 120,160" fill="#fef9c3"/>
+  <polygon points="136,160 144,172 152,160" fill="#fef9c3"/>
+</svg>
